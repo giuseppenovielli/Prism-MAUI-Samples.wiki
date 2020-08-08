@@ -40,7 +40,7 @@ Last Update 08/08/2020
 
 * Compile Project
 
-* At the end a new folder PrismFullNavigation/PrismFullNavigation.Android/bin/obfuscate contain .dll .NET Standard obfuscate that files copy also into:
+* At the end a new folder PrismFullNavigation/PrismFullNavigation.Android/bin/obfuscate contain .dll .NET Standard obfuscate that files, are already copied into:
 * PrismFullNavigation/PrismFullNavigation.Android/bin/Release
 * PrismFullNavigation/PrismFullNavigation/bin/Release/netstandard2.0
 * PrismFullNavigation/PrismFullNavigation/obj/Release/netstandard2.0
